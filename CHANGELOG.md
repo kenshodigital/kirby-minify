@@ -9,6 +9,12 @@ The format is based on [Keep a Changelog][eUf2P4] and this project adheres to [S
 
 ## [Unreleased]
 
+### Changed
+
+- **Breaking:** Required [Kirby 5.5][nAXf7M].
+
+[nAXf7M]: https://github.com/getkirby/kirby/releases/tag/5.5.0
+
 ## [2.1.0] - 2026-07-15
 
 ### Added

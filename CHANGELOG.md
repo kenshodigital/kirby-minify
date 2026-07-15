@@ -9,6 +9,24 @@ The format is based on [Keep a Changelog][eUf2P4] and this project adheres to [S
 
 ## [Unreleased]
 
+## [2.1.0] - 2026-07-15
+
+### Added
+
+- New helper functions.
+  - `\Kensho\Minify\html`
+  - `\Kensho\Minify\xml`
+
+### Changed
+
+- Preserves space between text-level inline elements.
+- Preserves whitespace for preformatted elements.
+
+### Deprecated
+
+- Old helper function.
+  - `\Kensho\Minify\minify`
+
 ## [2.0.0] - 2026-06-19
 
 ### Changed

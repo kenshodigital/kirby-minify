@@ -15,6 +15,11 @@ The format is based on [Keep a Changelog][eUf2P4] and this project adheres to [S
 
 [nAXf7M]: https://github.com/getkirby/kirby/releases/tag/5.5.0
 
+### Removed
+
+- **Breaking:** Removed deprecated helper function.
+  - `\Kensho\Minify\minify`
+
 ## [2.1.0] - 2026-07-15
 
 ### Added
